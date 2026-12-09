@@ -1,0 +1,22 @@
+.access-screen{min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:28px 20px;background:var(--bg)}
+.access-card{width:100%;max-width:440px;background:white;border:1px solid var(--line);border-radius:16px;padding:36px;box-shadow:0 12px 45px #18284308}
+.access-brand{padding-bottom:28px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.access-form h2{font-size:1.25rem;letter-spacing:-.3px;line-height:1.4}
+.access-form p{font-size:.875rem;color:var(--muted);margin:8px 0 25px}
+.access-form label{display:block;font-size:.875rem;font-weight:600;margin-bottom:8px}
+.access-form input{width:100%;height:50px;border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:#f9fafd;color:var(--ink);font-size:1rem}
+.access-form input[aria-invalid="true"]{border-color:#be3c48}
+.access-form>.primary{width:100%;margin-top:18px;min-height:46px}
+.access-form>.text-button{display:block;margin:16px auto 0}
+.access-form .access-code{font-size:1.25rem;letter-spacing:.4em;text-align:center;font-variant-numeric:tabular-nums}
+.access-code::placeholder{font-size:.9375rem;letter-spacing:normal}
+.access-message{font-size:.875rem;color:#a32d3d;line-height:1.6;margin-top:18px}
+.access-card .noscript{font-size:.875rem;margin-top:18px}
+@media(max-width:480px){.access-screen{padding:20px 16px}.access-card{padding:28px 24px}.access-brand{padding-bottom:24px;margin-bottom:24px}.access-form h2{font-size:1.125rem}}
+.access-clock{display:block;width:150px;height:150px;margin:0 auto 26px;padding:0;border:0;border-radius:50%;background:white;box-shadow:0 6px 22px #18284318;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.access-clock:hover{box-shadow:0 8px 26px #2459d333}.access-clock:active{transform:scale(.98)}
+.access-clock svg{display:block;width:100%;height:100%;stroke-width:1}
+.clock-rim{fill:#f9fafd;stroke:var(--blue);stroke-width:4}.clock-tick{stroke:#9aa7ba;stroke-width:2}.clock-tick.major{stroke:var(--ink);stroke-width:3.5}
+.clock-hand{stroke:var(--ink)}.clock-second{stroke:#d94452}.clock-pin{fill:var(--blue);stroke:none}
+.access-clock svg *{pointer-events:none}
+
